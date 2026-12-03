@@ -83,7 +83,7 @@ try:
     I.EXP = exp
     viejo = "Sample report on Begudes Nord, a fictitious drinks company — Power BI Desktop, TCViz theme"
     assert viejo in ficha   # la imagen es del simulador y con otros datos: el pie de la plantilla mentiría
-    ficha = ficha.replace(viejo, DATOS + " — drawn by the visual, Report theme, free tier")
+    ficha = ficha.replace(viejo, DATOS + " — free tier")
     h1 = os.path.join(OUT, "infographic.html")
     open(h1, "w", encoding="utf-8").write(ficha)
     render(h1, "infographic")
